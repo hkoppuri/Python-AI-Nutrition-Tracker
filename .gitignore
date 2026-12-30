@@ -1,0 +1,23 @@
+# Virtual environment
+.venv/
+
+# Environment variables and secrets
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Testing cache
+.pytest_cache/
+
+# Frontend dependencies
+node_modules/
+
+# Machine learning files
+*.pt
+*.pth
+*.onnx
+
+# IDE settings
+.vscode/
